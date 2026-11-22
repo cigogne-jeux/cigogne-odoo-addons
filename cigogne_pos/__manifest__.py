@@ -3,8 +3,8 @@
 
 {
     "name": "Point of Sale",
-    "summary": "Restore accounting entries for opening cash differences",
-    "version": "18.0.1.0.0",
+    "summary": "Small improvements to the point of sale",
+    "version": "18.0.1.0.1",
     "development_status": "Beta",
     "category": "Point of Sale",
     "website": "https://github.com/cigogne-jeux/cigogne-odoo-addons",
@@ -14,4 +14,10 @@
     "depends": [
         "point_of_sale",
     ],
+    "assets": {
+        "point_of_sale._assets_pos": [
+            "cigogne_pos/static/src/js/**/*",
+            "cigogne_pos/static/src/xml/**/*",
+        ],
+    },
 }
