@@ -1,0 +1,181 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* cigogne_google_opening_hours
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: cigogne_google_opening_hours
+#. odoo-python
+#: code:addons/cigogne_google_opening_hours/models/google_opening_hours.py:0
+msgid "Calendars in 2 weeks mode are not supported."
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model:ir.model,name:cigogne_google_opening_hours.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model:ir.model.fields.selection,name:cigogne_google_opening_hours.selection__res_config_settings__google_opening_hours_mode__off
+msgid "Disabled"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model:ir.model.fields.selection,name:cigogne_google_opening_hours.selection__res_config_settings__google_opening_hours_mode__dry_run
+msgid "Dry run (log the payload only)"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model_terms:ir.ui.view,arch_db:cigogne_google_opening_hours.res_config_settings_view_form
+msgid ""
+"Dry run only logs the payload. Live updates the Google location when the "
+"hours change."
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#. odoo-python
+#: code:addons/cigogne_google_opening_hours/models/google_opening_hours.py:0
+msgid "Google API error %(status)s: %(body)s"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model_terms:ir.ui.view,arch_db:cigogne_google_opening_hours.res_config_settings_view_form
+msgid "Google Business Profile"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model:ir.model.fields,field_description:cigogne_google_opening_hours.field_res_config_settings__google_opening_hours_location_id
+msgid "Google Location"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model_terms:ir.ui.view,arch_db:cigogne_google_opening_hours.res_config_settings_view_form
+msgid "Google Opening Hours"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model:ir.model,name:cigogne_google_opening_hours.model_google_opening_hours
+msgid "Google Opening Hours Synchronisation"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model:ir.actions.server,name:cigogne_google_opening_hours.ir_cron_google_opening_hours_ir_actions_server
+msgid "Google Opening Hours: Synchronise"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model:ir.model.fields,help:cigogne_google_opening_hours.field_res_config_settings__google_opening_hours_location_id
+msgid "Google location identifier, e.g. locations/1234567890."
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model:ir.model.fields.selection,name:cigogne_google_opening_hours.selection__res_config_settings__google_opening_hours_mode__live
+msgid "Live"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model_terms:ir.ui.view,arch_db:cigogne_google_opening_hours.res_config_settings_view_form
+msgid "Location"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#. odoo-python
+#: code:addons/cigogne_google_opening_hours/models/google_opening_hours.py:0
+msgid "No Google location is configured."
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#. odoo-python
+#: code:addons/cigogne_google_opening_hours/models/google_opening_hours.py:0
+msgid "No reference calendar is configured."
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model:ir.model.fields,field_description:cigogne_google_opening_hours.field_res_config_settings__google_opening_hours_client_id
+msgid "OAuth Client ID"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model:ir.model.fields,field_description:cigogne_google_opening_hours.field_res_config_settings__google_opening_hours_client_secret
+msgid "OAuth Client Secret"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model_terms:ir.ui.view,arch_db:cigogne_google_opening_hours.res_config_settings_view_form
+msgid "OAuth Credentials"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model:ir.model.fields,field_description:cigogne_google_opening_hours.field_res_config_settings__google_opening_hours_refresh_token
+msgid "OAuth Refresh Token"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model_terms:ir.ui.view,arch_db:cigogne_google_opening_hours.res_config_settings_view_form
+msgid "Opening Hours"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model:ir.model.fields,field_description:cigogne_google_opening_hours.field_res_config_settings__google_opening_hours_calendar_id
+#: model_terms:ir.ui.view,arch_db:cigogne_google_opening_hours.res_config_settings_view_form
+msgid "Reference Calendar"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model_terms:ir.ui.view,arch_db:cigogne_google_opening_hours.res_config_settings_view_form
+msgid "Save the settings, then run the synchronisation immediately."
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model_terms:ir.ui.view,arch_db:cigogne_google_opening_hours.res_config_settings_view_form
+msgid ""
+"Standard opening hours. Global time off are published as special hours."
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model:ir.model.fields,help:cigogne_google_opening_hours.field_res_config_settings__google_opening_hours_calendar_id
+msgid ""
+"Standard opening hours. Global time off of this calendar are published as "
+"special hours."
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model_terms:ir.ui.view,arch_db:cigogne_google_opening_hours.res_config_settings_view_form
+msgid "Synchronisation"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model:ir.model.fields,field_description:cigogne_google_opening_hours.field_res_config_settings__google_opening_hours_mode
+msgid "Synchronisation Mode"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model_terms:ir.ui.view,arch_db:cigogne_google_opening_hours.res_config_settings_view_form
+msgid "Synchronise"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#: model_terms:ir.ui.view,arch_db:cigogne_google_opening_hours.res_config_settings_view_form
+msgid "Synchronise now"
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#. odoo-python
+#: code:addons/cigogne_google_opening_hours/models/google_opening_hours.py:0
+msgid "The Google credentials are incomplete."
+msgstr ""
+
+#. module: cigogne_google_opening_hours
+#. odoo-python
+#: code:addons/cigogne_google_opening_hours/models/google_opening_hours.py:0
+msgid "The reference calendar has no working hours."
+msgstr ""
