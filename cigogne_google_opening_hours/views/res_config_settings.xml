@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 La cigogne - Bar à jeux
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl-3.0) -->
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.base.setup</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority">90</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app
+                    data-string="Google Opening Hours"
+                    string="Google Opening Hours"
+                    name="cigogne_google_opening_hours"
+                    groups="base.group_system"
+                >
+                    <block title="Opening Hours" name="google_opening_hours_container">
+                        <setting
+                            string="Synchronisation"
+                            help="Dry run only logs the payload. Live updates the Google location when the hours change."
+                        >
+                            <field name="google_opening_hours_mode" />
+                        </setting>
+                        <setting
+                            string="Reference Calendar"
+                            help="Standard opening hours. Global time off are published as special hours."
+                        >
+                            <field name="google_opening_hours_calendar_id" />
+                        </setting>
+                        <setting
+                            string="Synchronise now"
+                            help="Save the settings, then run the synchronisation immediately."
+                        >
+                            <button
+                                name="action_google_opening_hours_sync"
+                                type="object"
+                                string="Synchronise"
+                                class="btn-link"
+                                icon="oi-arrow-right"
+                            />
+                        </setting>
+                    </block>
+                    <block
+                        title="Google Business Profile"
+                        name="google_opening_hours_api"
+                    >
+                        <setting string="Location">
+                            <field name="google_opening_hours_location_id" />
+                        </setting>
+                        <setting string="OAuth Credentials">
+                            <div class="content-group">
+                                <div class="row mt8">
+                                    <label
+                                        class="col-lg-3"
+                                        for="google_opening_hours_client_id"
+                                    />
+                                    <field name="google_opening_hours_client_id" />
+                                </div>
+                                <div class="row mt8">
+                                    <label
+                                        class="col-lg-3"
+                                        for="google_opening_hours_client_secret"
+                                    />
+                                    <field
+                                        name="google_opening_hours_client_secret"
+                                        password="True"
+                                    />
+                                </div>
+                                <div class="row mt8">
+                                    <label
+                                        class="col-lg-3"
+                                        for="google_opening_hours_refresh_token"
+                                    />
+                                    <field
+                                        name="google_opening_hours_refresh_token"
+                                        password="True"
+                                    />
+                                </div>
+                            </div>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>
