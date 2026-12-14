@@ -1,1 +1,1 @@
-- Julien Guenat \<<julien@jguenat.ch>\>
+- Julien Guenat
